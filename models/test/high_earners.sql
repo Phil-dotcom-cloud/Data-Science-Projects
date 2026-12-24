@@ -1,5 +1,5 @@
 
-{{ config(materialized='table') }}
+{{ config(materialized='table', alias='employees_high_salary') }}
 
 select
     name,
