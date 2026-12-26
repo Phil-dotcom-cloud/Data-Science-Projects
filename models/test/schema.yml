@@ -1,0 +1,24 @@
+version: 2
+models:
+   - name: dim_employee
+     description: "It contains employee information"
+     columns: 
+     - name: id 
+       description: "The primary key for this table" 
+       data_tests:
+       - unique
+       - not_null
+       
+
+
+     - name:  country
+       description: "This contains country information of teh customer"
+       data_tests: 
+       - not_null  
+
+
+     - name: salary_band
+       data_tests:
+       - accepted_values:
+              arguments:
+                values: ['high', 'standard']
