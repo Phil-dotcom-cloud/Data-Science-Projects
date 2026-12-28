@@ -1,4 +1,13 @@
 version: 2
+
+sources:
+  - name: practice
+    database: DATABSE_TEST2
+    schema: TEST
+    tables:
+      - name: emp_test1
+
+
 models:
    - name: dim_employee
      description: "It contains employee information"
