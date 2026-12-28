@@ -5,7 +5,16 @@ sources:
     database: DATABSE_TEST2
     schema: TEST
     tables:
-      - name: emp_test1
+       - name: emp_test1
+         description: "Raw employee records"
+         columns:
+          - name: id
+            data_tests:
+              - unique
+              - not_null
+          - name: salary
+            data_tests:
+              - not_null
 
 
 models:
@@ -18,7 +27,6 @@ models:
        - unique
        - not_null
        
-
 
      - name:  country
        description: "This contains country information of teh customer"
