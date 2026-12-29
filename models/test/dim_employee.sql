@@ -1,3 +1,6 @@
+
+{{ config(post_hook="insert into {{ target.database }}.{{ target.schema }}.dbt_audit select '{{ this.name }}', sysdate()") }}
+
 select
     id,
     lower(name) as name,
@@ -8,3 +11,5 @@ select
     end as country,
     {{ salary_band('salary') }} as salary_band
 from {{ source('Raw_Data', 'emp_test1') }}
+
+

@@ -42,3 +42,7 @@ models:
       +materialized: table
     test: 
       +materialized: view
+
+
+on-run-start:
+  - "create table if not exists {{ target.database }}.{{ target.schema }}.dbt_audit (model_name string, run_at timestamp_ntz)"
